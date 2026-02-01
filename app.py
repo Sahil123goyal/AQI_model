@@ -1,5 +1,5 @@
 import streamlit as st
-import joblib
+# import joblib
 import numpy as np
 
 model = joblib.load("aqi_model.pkl")
@@ -21,3 +21,4 @@ if st.button("Predict AQI"):
     pred = model.predict(data)
     result = le.inverse_transform(pred)[0]
     st.success(f"AQI Category: {result}")
+
